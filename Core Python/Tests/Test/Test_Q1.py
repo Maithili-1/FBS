@@ -20,7 +20,7 @@ while True:
         s = Stud(id, name, marks)
         li.append(s)
         
-    ch = input("Do you want to continue (Y/N) : ")
+    ch = input("Do you want to continue(Y/N) : ")
     if ch=='N' or ch=="n":
         break
 
