@@ -1,0 +1,1 @@
+Python programming is an interpreted, object-oriented, and platform-independent programming language.
